@@ -1,0 +1,13 @@
+{
+  "name": "demo-web-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "validate-package": "node scripts/validate-package-json.cjs"
+  }
+}
+
