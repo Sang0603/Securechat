@@ -8,6 +8,10 @@
     "dev": "node server.js",
     "start": "node server.js",
     "validate-package": "node scripts/validate-package-json.cjs"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.0.2",
+    "ws": "^8.18.3"
   }
 }
-
