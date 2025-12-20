@@ -131,3 +131,9 @@ Server sẽ chạy tại `http://localhost:3000`
 - Trong production, cần có key exchange protocol hoặc key directory service
 - Public key fingerprint được hiển thị để verify anti-MITM
 
+## Thành viên nhóm
+- Trần Thiện Sáng(trưởng nhóm)
+- Nguyễn Thị Hạnh An
+- Chu Tiến Dũng
+
+
