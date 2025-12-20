@@ -23,11 +23,6 @@ npm install
 
 ### 2. Setup MongoDB
 
-**Option A: MongoDB Local**
-- Cài MongoDB Community Edition
-- Chạy MongoDB service
-- Connection string: `mongodb://127.0.0.1:27017/securechat`
-
 **Option B: MongoDB Atlas**
 - Tạo account tại https://www.mongodb.com/cloud/atlas
 - Tạo cluster và database
@@ -39,22 +34,11 @@ npm install
 
 Tạo file `.env` trong thư mục gốc với nội dung:
 
-**Cho MongoDB Local:**
-```
-MONGODB_URI=mongodb://127.0.0.1:27017/securechat
-PORT=3000
-```
-
 **Cho MongoDB Atlas:**
 ```
-MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/securechat?retryWrites=true&w=majority
+MONGODB_URI=mongodb+srv://securechat:123456ASZ@cluster.mongodb.net/securechat?retryWrites=true&w=majority
 PORT=3000
 ```
-
-⚠️ **Lưu ý quan trọng:**
-- Thay `username`, `password`, và `cluster.mongodb.net` bằng thông tin thực của bạn
-- Đảm bảo connection string có đầy đủ database name (`securechat`) và options
-- Nếu connection string bị cắt ngắn, copy lại từ MongoDB Atlas
 
 **Cách tạo/đổi Database User (username & password):**
 1. Vào MongoDB Atlas → **Database Access** (hoặc "Truy cập người dùng cơ sở dữ liệu")
