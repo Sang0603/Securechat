@@ -119,5 +119,6 @@ Server sẽ chạy tại `http://localhost:3000`
 - Trần Thiện Sáng(trưởng nhóm)
 - Nguyễn Thị Hạnh An
 - Chu Tiến Dũng
-
+  
+## Web đã được deploy: https://securechat-bjyn.onrender.com/ 
 
